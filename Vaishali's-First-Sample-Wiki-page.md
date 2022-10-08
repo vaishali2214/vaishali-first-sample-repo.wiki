@@ -1,3 +1,7 @@
+# Table of Contents
+1. [Title](#First-Sample-Wiki-Page )
+2. [Sub Title](#practicing-wiki-pages )
+
 # First Sample Wiki Page
 ## practicing wiki pages
 Welcome to my first sample wiki page in my first sample repository.
