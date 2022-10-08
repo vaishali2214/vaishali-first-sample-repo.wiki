@@ -6,6 +6,9 @@ Welcome to my first sample wiki page in my first sample repository.
 --- | --- | --- |
 | col 1 text | col 2 text | col 3 text |
 
+[vaishaliag@yahoo.com](mailtovaishaliag@yahoo.com)
+
+![My Favorite Quote](https://github.com/vaishali2214/vaishali-first-sample-repo/blob/main/main-qimg-6846f3099a12c12ccab18a8a18fea731-lq.jpg)
 
 
 
