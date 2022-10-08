@@ -1,1 +1,1 @@
-Welcome to the vaishali-first-sample-repo wiki!
+Welcome to my first sample wiki page in my first sample repository.
